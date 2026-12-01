@@ -1,0 +1,64 @@
+p{
+color: red;
+background-color: yellow;
+}
+
+.box{
+    color: blue;
+    background-color: chartreuse;
+}
+
+#fix{
+    color: green;
+    background-color: rgb(238, 27, 27);
+}   
+*{
+    font-family: Arial;
+    font-style: italic;
+}
+div~p{
+    color: rgba(235, 237, 237, 0.669);
+    background-color: blueviolet;
+}
+.chs > *{
+    color: rgb(157, 14, 219);
+    background-color: darksalmon;
+}
+.chs > h4{
+    color: rgb(14, 219, 157);
+    background-color: deeppink;
+}
+.parent > div {
+    color: red;
+    background-color: yellow;
+}
+h2 + p {
+    color: rgb(45, 208, 30);
+}
+.mox + .mox {
+
+    color: rgb(25, 12, 111);
+    background-color: rgb(238, 27, 27);
+}
+h2 ~ p {
+    color: rgb(167, 207, 55);
+    background-color: rgb(23, 24, 7);
+
+}
+.older ~ div {
+    color: rgb(28, 13, 155);
+    background-color: salmon;
+
+}
+h3 ~ span {
+    color: rgb(139, 18, 119);
+    background-color: aqua;
+}
+.owner div:first-child {
+    color: white;
+    background-color: green;
+}
+.owner div:last-child {
+    color: rgb(30, 26, 161);
+    background-color: rgb(102, 128, 0);
+}
